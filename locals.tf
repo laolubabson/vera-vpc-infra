@@ -4,3 +4,5 @@ locals {
   }
   vpc_name = "${var.cust_name}-vpc-${var.env}"
 }
+
+
